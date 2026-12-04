@@ -44,7 +44,7 @@ Install the latest prebuilt `x86_64` binaries (`attack-shark-r1` + `attack-shark
 curl -fsSL https://raw.githubusercontent.com/joaomateusbr12-blip/attack-shark-R1/main/install.sh | bash
 ```
 
-Or download `attack-shark-r1-linux-x86_64.tar.gz` from [GitHub Releases](https://github.com/joaomateusbr12-blip/attack-shark-R1/releases/latest), extract it, and run:
+Or download `attack-shark-r1-linux-x86_64.tar.gz` from [GitHub Releases](https://github.com/joaomateusbr12-blip/attack-shark-R1-Linux/releases/latest), extract it, and run:
 
 ```bash
 ./install.sh
