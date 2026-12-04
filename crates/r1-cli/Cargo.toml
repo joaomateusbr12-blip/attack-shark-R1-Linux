@@ -1,0 +1,23 @@
+[package]
+name = "r1-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Full-featured Linux CLI configurator for the Attack Shark R1 mouse"
+
+[[bin]]
+name = "attack-shark-r1"
+path = "src/main.rs"
+
+[dependencies]
+r1-protocol = { path = "../r1-protocol" }
+r1-hid = { path = "../r1-hid" }
+anyhow.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

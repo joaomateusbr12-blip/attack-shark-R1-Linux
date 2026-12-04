@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Attack Shark R1 Configurator
+GenericName=Gaming Mouse Configurator
+Comment=Configure DPI, polling rate, key remapping, and power settings for the Attack Shark R1 mouse
+X-GNOME-Autostart-enabled=false
+TryExec=attack-shark-r1-gui
+Exec=attack-shark-r1-gui
+Icon=input-mouse
+Terminal=false
+Type=Application
+Categories=Settings;HardwareSettings;
+Keywords=mouse;gaming;attack-shark;dpi;macro;keymap;hid;
+StartupWMClass=attack-shark-r1-gui

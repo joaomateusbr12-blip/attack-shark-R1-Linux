@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/r1-protocol",
+    "crates/r1-hid",
+    "crates/r1-cli",
+    "crates/r1-gui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/4mrco/attack-shark-r1-rs"
+authors = ["Marco"]
+
+[workspace.dependencies]
+thiserror = "2"
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+clap = { version = "4", features = ["derive"] }
+hidapi = { version = "2", default-features = false, features = ["linux-native"] }
+rusb = { version = "0.9", features = ["vendored"] }
+eframe = "0.31"
+egui = "0.31"
+proptest = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

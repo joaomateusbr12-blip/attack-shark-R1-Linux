@@ -1,0 +1,16 @@
+[package]
+name = "r1-protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Pure Rust USB HID protocol encoder, decoder, and validation library for the Attack Shark R1 mouse"
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true

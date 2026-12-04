@@ -1,0 +1,15 @@
+[package]
+name = "r1-hid"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Linux HID transport (hidraw + rusb fallback) and device controller for Attack Shark R1"
+
+[dependencies]
+r1-protocol = { path = "../r1-protocol" }
+hidapi.workspace = true
+rusb.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
